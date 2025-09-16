@@ -95,3 +95,4 @@ git stash pop
 git push origin v1.0.0
 ## Example for pwd
 ## Example for ls
+## Example for cd
