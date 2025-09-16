@@ -105,3 +105,4 @@ git push origin v1.0.0
 ## Example for head_tail
 ## Example for grep
 ## Example for find
+## Example for chmod
