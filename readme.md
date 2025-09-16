@@ -139,3 +139,7 @@ git push origin v1.0.0
 
 ### Example for mv
 
+
+
+### Example for rm
+
