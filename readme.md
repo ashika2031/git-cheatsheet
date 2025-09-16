@@ -94,3 +94,4 @@ git stash pop
 15.git tag v1.0.0
 git push origin v1.0.0
 ## Example for pwd
+## Example for ls
