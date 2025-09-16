@@ -102,3 +102,4 @@ git push origin v1.0.0
 ## Example for mv
 ## Example for rm
 ## Example for cat
+## Example for head_tail
